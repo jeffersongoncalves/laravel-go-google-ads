@@ -2,6 +2,10 @@
 
 # Laravel Go Google Ads
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-google-ads?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-google-ads/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-google-ads/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-google-ads/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-google-ads?style=flat-square)](LICENSE.md)
+
 Google Ads REST client for [Laravel for Go](https://go.laravel.com): GAQL search (streamed), account info, campaigns, campaign / ad group / keyword performance, pause / enable campaigns and budget updates.
 
 Go port of [jeffersongoncalves/laravel-google-ads](https://github.com/jeffersongoncalves/laravel-google-ads). The PHP package returns empty results on failure; this one returns `*googleads.APIError` (status + body), `*googleads.InvalidCustomerIDError` or the transport error.
